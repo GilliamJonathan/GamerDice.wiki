@@ -1,20 +1,20 @@
 #Welcome to the GamerDice wiki
 
 ## Adding a directory
-* Supported Directorys
-* Adding a Steam Directory
-* Adding a General Directory
+* [Supported Directorys](https://github.com/JoNation/GamerDice/wiki/Adding-a-directory#supported-directorys)
+* [Adding a Steam Directory](https://github.com/JoNation/GamerDice/wiki/Adding-a-directory#adding-a-steam-directory)
+* [Adding a General Directory](https://github.com/JoNation/GamerDice/wiki/Adding-a-directory#adding-a-custom-directory)
 
 ## Adding a game
-* Supported Games
-* Adding a Steam Game
-* Adding a Game
+* [Supported Games](https://github.com/JoNation/GamerDice/wiki/Adding-a-Game#supported-games)
+* [Adding a Steam Game](https://github.com/JoNation/GamerDice/wiki/Adding-a-Game#adding-a-steam-game)
+* [Adding a Game](https://github.com/JoNation/GamerDice/wiki/Adding-a-Game#adding-a-game)
 
 ## Removing a game
-* Currently unsupported
+* _Currently unsupported_
 
 ## Removing a directory
-* Currently unsupported
+* _Currently unsupported_
 
 # Future Features
 * _Game removal_
