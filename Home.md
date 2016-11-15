@@ -1,5 +1,3 @@
-#Welcome to the GamerDice wiki
-
 ## Adding a directory
 * [Supported Directorys](https://github.com/JoNation/GamerDice/wiki/Adding-a-directory#supported-directorys)
 * [Adding a Steam Directory](https://github.com/JoNation/GamerDice/wiki/Adding-a-directory#adding-a-steam-directory)
