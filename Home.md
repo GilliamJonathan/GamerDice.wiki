@@ -15,8 +15,6 @@
 * _Currently unsupported_
 
 # Future Features
-* _Game removal_
-* _Directory removal_
 * _Steam icon support_
 * _Origin support_
 * _About page_
